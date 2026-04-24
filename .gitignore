@@ -1,0 +1,73 @@
+# ============================================================
+# Attendance.API — .NET
+# ============================================================
+
+# Build output
+Queue.API/bin/
+Queue.API/obj/
+
+# Visual Studio local files
+Queue.API/.vs/
+Queue.API/*.user
+Queue.API/*.suo
+
+# Sensitive config — use environment variables or User Secrets instead
+Queue.API/appsettings.Development.json
+Queue.API/appsettings.*.json
+# WARNING: appsettings.json contains a hardcoded DB password.
+# Move the ConnectionStrings to User Secrets or env vars and add it below:
+# Queue.API/appsettings.json
+
+# Certificates / secrets
+Queue.API/*.pfx
+Queue.API/*.p12
+Queue.API/*.key
+
+# ============================================================
+# Queue.UI — Vue 3 / Vite / Node
+# ============================================================
+
+# Dependencies
+Queue.UI/node_modules/
+
+# Build output
+Queue.UI/dist/
+Queue.UI/dist-ssr/
+
+# Test coverage
+Queue.UI/coverage/
+
+# Vite temp files
+Queue.UI/*.timestamp-*-*.mjs
+Queue.UI/*.tsbuildinfo
+
+# Lint cache
+Queue.UI/.eslintcache
+
+# Local env files (may contain API keys / secrets)
+Queue.UI/.env.local
+Queue.UI/.env.*.local
+
+# ============================================================
+# OS & editor
+# ============================================================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# JetBrains IDEs
+.idea/
+
+# VS Code (keep shared settings, ignore personal/local)
+.vscode/settings.json
+.vscode/launch.json
+.vscode/*.log
+
+# Logs
+*.log
+logs/
